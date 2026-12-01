@@ -1,61 +1,43 @@
 [
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3391540",
-    "title": "INGINER INSTALATII PENTRU CONSTRUCTII",
-    "company": "INSTAL POINT SRL",
-    "location": [
-      "Bacău",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.515Z",
-    "status": "scraped",
-    "tags": [
-      "documentatie tehnica",
-      "coordonare executie"
-    ],
-    "matchPercentage": 92,
-    "reason": "Inginer instalații pentru construcții cu sub 3 ani experiență, analiză de proiecte, urmărire tehnică pe șantier și colaborare cu proiectanții."
-  },
-  {
-    "url": "https://www.jobdirect.ro/job/inginer-proiectant-sisteme-de-securitate-bucuresti-salariu-10-000-lei",
-    "title": "Inginer Proiectant Sisteme de Securitate – București – Salariu 10.000 lei - Job Direct",
-    "company": "JOB DIRECT S.R.L.",
+    "url": "https://www.jobs-continentalhotels.ro/ro/job-details/130-tehnician-inginer_instalatii_sanitare_si_hvac",
+    "title": "Tehnician/Inginer Instalatii Sanitare si HVAC",
+    "company": "CONTINENTAL HOTELS SA",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.548Z",
+    "date": "2026-11-30T18:19:04.839Z",
     "status": "scraped",
     "tags": [
-      "proiectare instalații",
-      "AutoCAD"
+      "mentenanta instalatiilor",
+      "coordonarea executiei"
     ],
-    "matchPercentage": 85,
-    "reason": "Inginer proiectant cu proiecte, memorii, scheme, AutoCAD și coordonarea execuției, nivel fără cerințe de senioritate."
+    "matchPercentage": 90,
+    "reason": "Coordonare și mentenanță instalații sanitare și HVAC în clădiri, potrivire directă cu domeniul."
   },
   {
-    "url": "https://traust.ro/cariere/tehnician-mentenanta-hvac",
-    "title": "Tehnician Mentenanta HVAC",
-    "company": "TRAUST S.R.L.",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/EtbUWrw5yM",
+    "title": "Inginer Proiectant Joasa Tensiune &amp; Curenti Slabi",
+    "company": "DIRECT ONE SA",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.504Z",
+    "date": "2026-11-30T23:35:46Z",
     "status": "scraped",
     "tags": [
-      "întreținere",
-      "exploatare"
+      "proiectarea instalatiilor",
+      "documentatie tehnica"
     ],
     "matchPercentage": 82,
-    "reason": "Mentenanță, montaj și igienizare de echipamente HVAC, domeniu direct, fără cerință de experiență."
+    "reason": "Proiectare instalații electrice joasă tensiune și curenți slabi pentru clădiri, potrivire directă."
   },
   {
-    "url": "https://www.erbasu.ro/job/bim-coordinator-integrare-si-implementare-bim",
-    "title": "BIM COORDINATOR – INTEGRARE SI IMPLEMENTARE BIM - Construcții Erbașu",
+    "url": "https://www.erbasu.ro/job/inginer-instalatii-executie-hd",
+    "title": "INGINER INSTALATII - EXECUTIE - Construcții Erbașu",
     "company": "ERBASU EDIL CONSTRUCT SA",
     "location": [
       "București",
@@ -65,171 +47,208 @@
     "date": "2026-11-29T22:08:20.080Z",
     "status": "scraped",
     "tags": [
-      "BIM",
-      "Integrare sisteme"
+      "coordonarea execuției",
+      "instalații"
     ],
     "matchPercentage": 82,
-    "reason": "Rolul folosește direct modelarea BIM și integrarea multidisciplinară a instalațiilor în clădiri, fără a impune un nivel senior."
+    "reason": "Inginer instalații execuție cu coordonarea lucrărilor de instalații, domeniu direct și nivel potrivit."
   },
   {
-    "url": "https://vestfrost.ro/cariere.php",
-    "title": "Frigotehnist Industrial &amp; Comercial (Certificat F-Gas)",
-    "company": "VESTFROST SERVICES S.R.L.",
+    "url": "https://cariere.carmistin.ro/jobs/asistent-project-manager-constructii-industriale-bucuresti",
+    "title": "Asistent Project Manager – Construcții industriale",
+    "company": "CARMISTIN AGRI S.R.L.",
     "location": [
-      "Timișoara",
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.562Z",
+    "date": "2026-12-01T00:07:57.076Z",
     "status": "scraped",
     "tags": [
-      "Mentenanță",
-      "Exploatare"
+      "management proiecte",
+      "coordonare execuție"
     ],
     "matchPercentage": 80,
-    "reason": "Montajul, punerea în funcțiune și mentenanța preventivă a camerelor frigorifice și chillerelor folosesc direct competențe de exploatare și întreținere a instalațiilor HVAC."
+    "reason": "Rolul de asistent project manager în construcții industriale implică coordonarea proiectelor și a specialităților de instalații, fiind potrivit pentru nivel junior/mid."
   },
   {
-    "url": "https://simtel.ro/cariere/inginer-proiectare-civila-mecanica-ofertare",
-    "title": "Inginer Proiectare Civila / Mecanica – Ofertare",
-    "company": "SIMTEL GRUP SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.535Z",
-    "status": "scraped",
-    "tags": [
-      "documentație tehnică",
-      "dimensionare"
-    ],
-    "matchPercentage": 78,
-    "reason": "Proiectare de instalații mecanice (ventilație, climatizare, stingere incendiu), documentație, dimensionare și respectarea normativelor, fără cerință senior în anunț."
-  },
-  {
-    "url": "https://www.jobdirect.ro/job/electrician-curenti-slabi-sisteme-de-securitate-bucuresti-salariu-6-000-lei",
-    "title": "Electrician Curenți Slabi / Sisteme de Securitate – București – Salariu 6.000 lei - Job Direct",
-    "company": "JOB DIRECT S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.548Z",
-    "status": "scraped",
-    "tags": [
-      "instalații electrice",
-      "execuție lucrări"
-    ],
-    "matchPercentage": 75,
-    "reason": "Electrician curenți slabi cu cablare, montaj, conectare și verificări, competențe directe de execuție a instalațiilor electrice."
-  },
-  {
-    "url": "https://www.jobdirect.ro/job/tehnician-sisteme-de-securitate-bucuresti-salariu-6-000-lei",
-    "title": "Tehnician Sisteme de Securitate – București – Salariu 6.000 lei - Job Direct",
-    "company": "JOB DIRECT S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.548Z",
-    "status": "scraped",
-    "tags": [
-      "mentenanță",
-      "echipamente"
-    ],
-    "matchPercentage": 72,
-    "reason": "Tehnician cu instalare, punere în funcțiune și mentenanță a sistemelor de securitate, instalații electrice de clădire."
-  },
-  {
-    "url": "https://todayworkforce.ro/jobs/inginer-tehnician-sisteme-de-securitate-cluj-napoca",
-    "title": "Inginer / Tehnician Sisteme de Securitate | Cluj - Napoca",
-    "company": "TODAY WORKFORCE S.R.L.",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/qjslVELwJw",
+    "title": "Inginer Calitate Instalatii",
+    "company": "ELECTROGRUP SA",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.519Z",
+    "date": "2026-11-30T23:35:49Z",
     "status": "scraped",
     "tags": [
-      "mentenanta",
-      "operare sisteme"
+      "coordonarea executiei",
+      "respectarea normativelor"
     ],
-    "matchPercentage": 68,
-    "reason": "Poziție tehnică în sisteme de securitate care acceptă absolvenți de instalații pentru clădiri cu 1 an experiență și implică punere în funcțiune și mentenanță."
+    "matchPercentage": 78,
+    "reason": "Verificarea calității lucrărilor MEP pe șantier se potrivește direct cu instalațiile pentru construcții."
   },
   {
-    "url": "https://todayworkforce.ro/jobs/inginer-tehnician-sisteme-de-securitate-timisoara",
-    "title": "Inginer / Tehnician Sisteme de Securitate | Timisoara",
-    "company": "TODAY WORKFORCE S.R.L.",
-    "location": [
-      "Timișoara",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.519Z",
-    "status": "scraped",
-    "tags": [
-      "mentenanta",
-      "operare sisteme"
-    ],
-    "matchPercentage": 68,
-    "reason": "Poziție tehnică în sisteme de securitate care acceptă absolvenți de instalații pentru clădiri cu 1 an experiență și implică punere în funcțiune și mentenanță."
-  },
-  {
-    "url": "https://www.erbasu.ro/job/tehnician-constructii",
-    "title": "TEHNICIAN CONSTRUCTII - Construcții Erbașu",
+    "url": "https://www.erbasu.ro/job/inginer-instalatii-hvac-sanitare-psi",
+    "title": "INGINER INSTALATII HVAC / SANITARE / PSI - Construcții Erbașu",
     "company": "ERBASU EDIL CONSTRUCT SA",
     "location": [
-      "România"
+      "București",
+      "Romania"
     ],
     "salary": null,
     "date": "2026-11-29T22:08:20.080Z",
     "status": "scraped",
     "tags": [
-      "execuție",
-      "șantier"
+      "proiectarea instalațiilor",
+      "HVAC"
     ],
-    "matchPercentage": 68,
-    "reason": "Stagiu pe șantier adresat explicit studenților la facultăți de construcții, domeniu înrudit, dar sarcini generale de șantier."
+    "matchPercentage": 73,
+    "reason": "Inginer instalații HVAC/sanitare/PSI cu sarcini directe de proiectare și dezvoltare tehnică, deși cere experiență solidă (mid)."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3286839",
-    "title": "352130 - TEHNICIAN PENTRU SISTEME DE DETECTIE, SUPRAVEGHERE VIDEO, CONTROL ACCES",
-    "company": "ZIP SECURITY SISTEMS SRL",
+    "url": "https://www.randstad.ro/locuri-de-munca/ajutor-montator-tubulatura-hvac-franta_lile-saint-denis_5497/",
+    "title": "ajutor montator tubulatură hvac. franța",
+    "company": "RANDSTAD ROMANIA SRL",
     "location": [
-      "Constanța",
+      "Lile-Saint-Denis",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T06:02:31Z",
+    "date": "2026-11-30T18:18:10.139Z",
     "status": "scraped",
     "tags": [
-      "integrare sisteme",
-      "echipamente"
+      "instalatii HVAC",
+      "retele instalatii"
     ],
-    "matchPercentage": 65,
-    "reason": "Tehnician pentru sisteme de detecție și control acces, fără experiență, care folosește competențe de instalații electrice de joasă tensiune."
+    "matchPercentage": 72,
+    "reason": "Montaj de tubulatura si retele HVAC pe santiere, domeniu direct de instalatii la nivel entry-level."
   },
   {
-    "url": "https://traust.ro/cariere/tehnician-mentenanta",
-    "title": "Tehnician Mentenanta",
-    "company": "TRAUST S.R.L.",
+    "url": "https://bepco.ro/cariere-bepco/operator-la-instalatiile-din-centralele-electrice-departament-exploatare",
+    "title": "Operator la Instalațiile din Centralele Electrice / Departament Exploatare",
+    "company": "BEPCO SRL",
+    "location": [
+      "Brașov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.086Z",
+    "status": "scraped",
+    "tags": [
+      "exploatare instalații",
+      "mentenanță"
+    ],
+    "matchPercentage": 72,
+    "reason": "Operator la instalatiile din centrale electrice, exploatare si mentenanta de instalatii termice/energetice, nivel de intrare potrivit."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w",
+    "title": "Inginer Implementare Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Piatra-Neamt",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
+    "status": "scraped",
+    "tags": [
+      "rețele de instalații",
+      "execuția lucrărilor"
+    ],
+    "matchPercentage": 70,
+    "reason": "Inginer implementare lucrări electrice, studiu proiecte, liste de materiale și execuție, potrivire parțială pe instalații electrice."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf",
+    "title": "Inginer Implementare Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Sibiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
+    "status": "scraped",
+    "tags": [
+      "rețele de instalații",
+      "execuția lucrărilor"
+    ],
+    "matchPercentage": 70,
+    "reason": "Inginer implementare lucrări electrice, studiu proiecte și verificare execuție, potrivire parțială pe instalații electrice."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/sb5lRNop3u",
+    "title": "Inginer Calitate Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Iași",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
+    "status": "scraped",
+    "tags": [
+      "normative tehnice",
+      "documentație tehnică"
+    ],
+    "matchPercentage": 66,
+    "reason": "Inginer calitate pentru lucrări de instalații electrice, folosește normative și documentație tehnică, potrivire parțială."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/oguBZks74u",
+    "title": "Inginer Calitate Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
+    "status": "scraped",
+    "tags": [
+      "normative tehnice",
+      "documentație tehnică"
+    ],
+    "matchPercentage": 66,
+    "reason": "Inginer calitate instalații electrice, verifică conformitatea cu standardele și proiectul, potrivire parțială."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/hdJCNz3hKz",
+    "title": "Inginer Calitate Electrice",
+    "company": "ELECTROGRUP SA",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.505Z",
+    "date": "2026-11-30T23:35:49Z",
     "status": "scraped",
     "tags": [
-      "întreținere",
-      "revizie"
+      "normative tehnice",
+      "documentație tehnică"
     ],
-    "matchPercentage": 63,
-    "reason": "Reparații de instalații electrice și sanitare la clienți, domeniu potrivit, dar rolul include și lacătuserie, vopsitorie și curățenie."
+    "matchPercentage": 66,
+    "reason": "Inginer control calitate lucrări electrice, utilizează normative și documentație tehnică, potrivire parțială."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/aACOOYIBiP",
+    "title": "Inginer Calitate Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Constanta",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
+    "status": "scraped",
+    "tags": [
+      "normative tehnice",
+      "documentație tehnică"
+    ],
+    "matchPercentage": 65,
+    "reason": "Inginer calitate electrică cu verificarea conformității lucrărilor și standardelor, potrivire parțială."
   }
 ]
