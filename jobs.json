@@ -1,58 +1,5 @@
 [
   {
-    "url": "https://tadeco.ro/cariere/coordonator-proiectare-inginer-proiectant",
-    "title": "Coordonator proiectare/Inginer proiectant",
-    "company": "TADECO CONSULTING S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.921Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare instalații",
-      "AutoCAD"
-    ],
-    "matchPercentage": 85,
-    "reason": "Inginer proiectant în instalații, cere diplomă în instalații/inginerie sanitară și AutoCAD/Urbano, potrivire directă de domeniu la nivel entry/mid."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/FOs0fT7Gtj",
-    "title": "Inginer Proiectare Instalatii Electrice Primare",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:30:16Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare instalatii",
-      "dimensionare instalatii"
-    ],
-    "matchPercentage": 80,
-    "reason": "Proiectare instalatii electrice primare cu dimensionare echipamente si conformitate cu normativele, potrivire directa."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/0lIDQtu2zZ",
-    "title": "Inginer Proiectare Instalatii Electrice Primare",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:30:16Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare instalatii",
-      "dimensionare instalatii"
-    ],
-    "matchPercentage": 80,
-    "reason": "Proiectare instalatii electrice primare cu dimensionare echipamente si conformitate cu normativele, potrivire directa."
-  },
-  {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/EtbUWrw5yM",
     "title": "Inginer Proiectant Joasa Tensiune &amp; Curenti Slabi",
     "company": "DIRECT ONE SA",
@@ -61,32 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:18:13Z",
+    "date": "2026-12-05T15:11:49Z",
     "status": "scraped",
     "tags": [
-      "proiectare instalatii",
-      "integrare sisteme"
+      "proiectarea instalatiilor",
+      "instalatii electrice"
     ],
-    "matchPercentage": 80,
-    "reason": "Proiectare instalatii electrice de joasa tensiune si curenti slabi pentru cladiri, potrivire directa pe domeniu."
-  },
-  {
-    "url": "https://www.jobs-continentalhotels.ro/ro/job-details/130-tehnician-inginer_instalatii_sanitare_si_hvac",
-    "title": "Tehnician/Inginer Instalatii Sanitare si HVAC",
-    "company": "CONTINENTAL HOTELS SA",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:18:00.255Z",
-    "status": "scraped",
-    "tags": [
-      "coordonare executie",
-      "mentenanta instalatii"
-    ],
-    "matchPercentage": 80,
-    "reason": "Coordonare executie si mentenanta instalatii sanitare si HVAC in hoteluri, potrivire directa pe domeniu."
+    "matchPercentage": 88,
+    "reason": "Proiectare instalații electrice de joasă tensiune și curenți slabi pentru clădiri."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/qjslVELwJw",
@@ -97,32 +26,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
-      "coordonare executie",
-      "normative tehnice"
+      "instalatii MEP",
+      "coordonarea executiei"
     ],
-    "matchPercentage": 78,
-    "reason": "Verificarea calitatii lucrarilor de instalatii MEP foloseste direct competentele tehnice de instalatii si normative."
+    "matchPercentage": 85,
+    "reason": "Monitorizează și verifică lucrări MEP de instalații mecanice, electrice și sanitare pe șantier."
   },
   {
-    "url": "https://traust.ro/cariere/tehnician-mentenanta-hvac",
-    "title": "Tehnician Mentenanta HVAC",
-    "company": "TRAUST S.R.L.",
+    "url": "https://www.jobs-continentalhotels.ro/ro/job-details/130-tehnician-inginer_instalatii_sanitare_si_hvac",
+    "title": "Tehnician/Inginer Instalatii Sanitare si HVAC",
+    "company": "CONTINENTAL HOTELS SA",
     "location": [
-      "Cluj-Napoca",
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.880Z",
+    "date": "2026-12-05T15:11:35.746Z",
     "status": "scraped",
     "tags": [
-      "mentenanta",
-      "HVAC"
+      "instalatii sanitare",
+      "mentenanta"
     ],
-    "matchPercentage": 75,
-    "reason": "Tehnician mentenanta HVAC cu montaj, depanare si intretinere sisteme de climatizare."
+    "matchPercentage": 85,
+    "reason": "Coordonare, verificare și mentenanță pentru instalații sanitare și HVAC în hoteluri."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w",
@@ -133,14 +62,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
-      "instalații electrice",
-      "execuția lucrărilor"
+      "instalatii electrice",
+      "executie lucrari"
     ],
-    "matchPercentage": 73,
-    "reason": "Inginer implementare lucrări electrice de medie/înaltă tensiune, studiul proiectelor, normative și execuție."
+    "matchPercentage": 82,
+    "reason": "Inginer implementare instalatii electrice MT/IT cu executie, masurari si normative, potrivire directa pe domeniu si nivel."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf",
@@ -151,14 +80,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
-      "instalații electrice",
-      "execuția lucrărilor"
+      "instalatii electrice",
+      "executie lucrari"
     ],
-    "matchPercentage": 73,
-    "reason": "Inginer implementare lucrări electrice cu studiu de proiecte, avize și verificări, potrivit domeniului."
+    "matchPercentage": 82,
+    "reason": "Inginer implementare instalatii electrice MT/IT cu executie, masurari si normative, potrivire directa pe domeniu si nivel."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/B5YbGEBGbY",
@@ -169,14 +98,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
-      "proiectare instalatii",
-      "dimensionare instalatii"
+      "proiectarea retelelor",
+      "instalatii electrice"
     ],
-    "matchPercentage": 72,
-    "reason": "Proiectare instalatii electrice secundare cu dimensionare, scheme si liste de echipamente, direct relevant."
+    "matchPercentage": 70,
+    "reason": "Proiectare instalații electrice secundare și SCADA, potrivire parțială cu rețelele electrice."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS",
@@ -187,14 +116,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
-      "proiectare instalatii",
-      "dimensionare instalatii"
+      "proiectarea retelelor",
+      "instalatii electrice"
     ],
-    "matchPercentage": 72,
-    "reason": "Proiectare instalatii electrice secundare cu dimensionare, scheme si liste de echipamente, direct relevant."
+    "matchPercentage": 70,
+    "reason": "Proiectare instalații electrice secundare și SCADA, potrivire parțială cu rețelele electrice."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/oguBZks74u",
@@ -205,32 +134,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
-      "instalații electrice",
-      "normative tehnice"
+      "instalatii electrice",
+      "coordonarea executiei"
     ],
-    "matchPercentage": 72,
-    "reason": "Inginer calitate pentru lucrări de instalații electrice, verifică normativele și execuția, domeniu și nivel potrivite."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/hdJCNz3hKz",
-    "title": "Inginer Calitate Electrice",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:30:16Z",
-    "status": "scraped",
-    "tags": [
-      "instalații electrice",
-      "normative tehnice"
-    ],
-    "matchPercentage": 72,
-    "reason": "Inginer control calitate pentru execuția instalațiilor electrice, potrivit competențelor tehnice și nivelului."
+    "matchPercentage": 68,
+    "reason": "Verifică calitatea lucrărilor electrice, fiind apropiat de execuția instalațiilor electrice."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/aACOOYIBiP",
@@ -241,14 +152,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
-      "instalații electrice",
-      "normative tehnice"
+      "instalatii electrice",
+      "coordonarea executiei"
     ],
-    "matchPercentage": 71,
-    "reason": "Inginer calitate lucrări electrice de joasă/medie/înaltă tensiune, potrivit competențelor de instalații electrice."
+    "matchPercentage": 68,
+    "reason": "Asigură calitatea lucrărilor electrice de instalații, inclusiv verificarea conformității tehnice."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/hdJCNz3hKz",
+    "title": "Inginer Calitate Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-05T15:21:22Z",
+    "status": "scraped",
+    "tags": [
+      "instalatii electrice",
+      "coordonarea executiei"
+    ],
+    "matchPercentage": 65,
+    "reason": "Controlul calității echipamentelor și lucrărilor de instalații, potrivire parțială cu domeniul."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/sb5lRNop3u",
@@ -259,137 +188,49 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
-      "instalații electrice",
-      "execuția lucrărilor"
-    ],
-    "matchPercentage": 71,
-    "reason": "Inginer control calitate pentru lucrări de instalații electrice, domeniu tehnic și nivel de entry/mid potrivite."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3460970",
-    "title": "ELECTRICIAN ÎN CONSTRUCTII CIVILE SI INDUSTRIALE",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "CLUJ-NAPOCA",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:30:16Z",
-    "status": "scraped",
-    "tags": [
-      "instalatii electrice",
-      "executie"
-    ],
-    "matchPercentage": 68,
-    "reason": "Electrician in constructii civile si industriale, executie si intretinere instalatii electrice, sub 3 ani experienta."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/war0SBYryL",
-    "title": "Dispecer Energetic de Centrala",
-    "company": "NOVA POWER &amp; GAS S.A.",
-    "location": [
-      "Campia Turzii",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T06:25:01Z",
-    "status": "scraped",
-    "tags": [
-      "exploatare instalații",
-      "monitorizare energetică"
+      "instalatii mecanice",
+      "coordonarea executiei"
     ],
     "matchPercentage": 65,
-    "reason": "Dispecer energetic pentru operarea stațiilor electrice și instalațiilor de producere, potrivire parțială pe exploatare instalații."
+    "reason": "Verifică lucrări de instalare echipamente mecanice și calitatea execuției, potrivire parțială."
   },
   {
-    "url": "https://www.publi24.ro/anunturi/locuri-de-munca/constructii-arhitectura-design/instalatori/anunt/angajam-instalator-mentenanta-pentru-fabrica-in-otopeni/428965g41398736720h4f7h4g88de543.html",
-    "title": "Angajam instalator mentenanta pentru fabrica in Otopeni",
-    "company": "ISS FACILITY SERVICES INTERNATIONAL S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:13:57Z",
-    "status": "scraped",
-    "tags": [
-      "mentenanta",
-      "exploatare"
-    ],
-    "matchPercentage": 64,
-    "reason": "Instalator mentenanta intr-o fabrica, potrivit pentru exploatarea si intretinerea instalatiilor."
-  },
-  {
-    "url": "https://www.electroglobal.ro/cariere/inginer-proiectant-electric",
-    "title": "Inginer proiectant electric",
-    "company": "ELECTROGLOBAL S.A.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-04T18:52:06.210Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare instalatii",
-      "selectie echipamente"
-    ],
-    "matchPercentage": 62,
-    "reason": "Proiectare electrica cu scheme DDE, selectie echipamente si softuri CAD, partial relevant pentru instalatiile electrice, la nivel de inginer."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162476972-working-student-production-maintenance",
-    "title": "Working Student - Production Maintenance",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:35:34.203Z",
-    "status": "scraped",
-    "tags": [
-      "mentenanta instalatii",
-      "revizie instalatii"
-    ],
-    "matchPercentage": 62,
-    "reason": "Mentenanta si inspectii tehnice de siguranta ale masinilor si instalatiilor, nivel de working student potrivit."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/bL6rHPpidb",
-    "title": "Inginer Ofertare Energetic",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:30:16Z",
-    "status": "scraped",
-    "tags": [
-      "studii fezabilitate",
-      "analize energetice"
-    ],
-    "matchPercentage": 60,
-    "reason": "Ofertare pentru proiecte de infrastructura energetica, cu solutii tehnice si devize, potrivire partiala pentru profilul de instalatii."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/IWatG3gVPA",
-    "title": "Inginer Ofertare Energetic",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/FOs0fT7Gtj",
+    "title": "Inginer Proiectare Instalatii Electrice Primare",
     "company": "ELECTROGRUP SA",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
-      "studii fezabilitate",
-      "analize energetice"
+      "proiectarea retelelor",
+      "instalatii electrice"
     ],
-    "matchPercentage": 60,
-    "reason": "Ofertare pentru proiecte de infrastructura energetica, cu solutii tehnice si devize, potrivire partiala pentru profilul de instalatii."
+    "matchPercentage": 65,
+    "reason": "Proiectare instalații electrice primare de stație, potrivire parțială cu infrastructura electrică."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/0lIDQtu2zZ",
+    "title": "Inginer Proiectare Instalatii Electrice Primare",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-05T15:21:22Z",
+    "status": "scraped",
+    "tags": [
+      "proiectarea retelelor",
+      "instalatii electrice"
+    ],
+    "matchPercentage": 65,
+    "reason": "Proiectare instalații electrice primare de stație, potrivire parțială cu infrastructura electrică."
   }
 ]
