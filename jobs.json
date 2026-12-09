@@ -1,39 +1,21 @@
 [
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf",
-    "title": "Inginer Implementare Electrice",
-    "company": "ELECTROGRUP SA",
+    "url": "https://www.jobs-continentalhotels.ro/ro/job-details/130-tehnician-inginer_instalatii_sanitare_si_hvac",
+    "title": "Tehnician/Inginer Instalatii Sanitare si HVAC",
+    "company": "CONTINENTAL HOTELS SA",
     "location": [
-      "Sibiu",
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:47:08Z",
+    "date": "2026-12-08T17:39:11.778Z",
     "status": "scraped",
     "tags": [
-      "executie instalatii",
-      "coordonare santier"
+      "instalatii HVAC",
+      "instalatii sanitare"
     ],
-    "matchPercentage": 90,
-    "reason": "Inginer implementare electrică (MT/IT) cu responsabilități directe de execuție, verificare și coordonare lucrări de instalații."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w",
-    "title": "Inginer Implementare Electrice",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Piatra-Neamt",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:47:08Z",
-    "status": "scraped",
-    "tags": [
-      "executie instalatii",
-      "coordonare santier"
-    ],
-    "matchPercentage": 90,
-    "reason": "Inginer implementare electrică (MT/IT) cu responsabilități directe de execuție, verificare și coordonare lucrări de instalații."
+    "matchPercentage": 85,
+    "reason": "Inginer instalații sanitare și HVAC, potrivire directă pe domeniu, execuție și mentenanță."
   },
   {
     "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-departament-tehnic-retele-si-instalatii/99291616",
@@ -47,29 +29,11 @@
     "date": "2026-12-07T00:00:00Z",
     "status": "scraped",
     "tags": [
-      "documentatie tehnica",
-      "retele instalatii"
+      "retele instalatii",
+      "documentatie tehnica"
     ],
-    "matchPercentage": 88,
-    "reason": "Rol tehnic de inginer pentru rețele și instalații (utilități), cu documentație tehnică și suport execuție direct relevante."
-  },
-  {
-    "url": "https://www.jobs-continentalhotels.ro/ro/job-details/130-tehnician-inginer_instalatii_sanitare_si_hvac",
-    "title": "Tehnician/Inginer Instalatii Sanitare si HVAC",
-    "company": "CONTINENTAL HOTELS SA",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:24:56.296Z",
-    "status": "scraped",
-    "tags": [
-      "instalatii sanitare",
-      "HVAC"
-    ],
-    "matchPercentage": 82,
-    "reason": "Tehnician/inginer instalații sanitare și HVAC pentru hoteluri, domeniu direct și nivel potrivit."
+    "matchPercentage": 85,
+    "reason": "Inginer in departamentul tehnic retele si instalatii cu proiectare, cantitati si documentatie de santier foloseste direct competentele tale."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/EtbUWrw5yM",
@@ -80,176 +44,50 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:25:38Z",
+    "date": "2026-12-08T17:38:53Z",
+    "status": "scraped",
+    "tags": [
+      "proiectare instalatii",
+      "instalatii electrice"
+    ],
+    "matchPercentage": 82,
+    "reason": "Proiectant instalații electrice de joasă tensiune și curenți slabi pentru clădiri, potrivire directă."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w",
+    "title": "Inginer Implementare Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Piatra-Neamt",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:52:24Z",
     "status": "scraped",
     "tags": [
       "instalatii electrice",
-      "proiectare"
+      "executie lucrari"
     ],
-    "matchPercentage": 80,
-    "reason": "Proiectant instalații electrice de joasă tensiune și curenți slabi pentru clădiri, domeniu direct relevant."
+    "matchPercentage": 82,
+    "reason": "Inginer implementare electrice pentru lucrari de MT/IT cu studierea proiectelor si liste de materiale foloseste competentele de instalatii electrice."
   },
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/hdJCNz3hKz",
-    "title": "Inginer Calitate Electrice",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf",
+    "title": "Inginer Implementare Electrice",
     "company": "ELECTROGRUP SA",
     "location": [
-      "Cluj-Napoca",
+      "Sibiu",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:47:08Z",
-    "status": "scraped",
-    "tags": [
-      "normative tehnice",
-      "executie instalatii"
-    ],
-    "matchPercentage": 80,
-    "reason": "Inginer calitate electrică în proiecte de infrastructură, relevant pentru instalații electrice și respectarea normativelor."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/aACOOYIBiP",
-    "title": "Inginer Calitate Electrice",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Constanta",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:47:08Z",
-    "status": "scraped",
-    "tags": [
-      "normative tehnice",
-      "executie instalatii"
-    ],
-    "matchPercentage": 80,
-    "reason": "Inginer calitate electrică pentru lucrări electrice, potrivit competențelor de instalații și control al execuției."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/sb5lRNop3u",
-    "title": "Inginer Calitate Electrice",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Iași",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:47:08Z",
-    "status": "scraped",
-    "tags": [
-      "normative tehnice",
-      "executie instalatii"
-    ],
-    "matchPercentage": 80,
-    "reason": "Inginer calitate electrică în proiecte energetice, relevant pentru instalații electrice și conformitate tehnică."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/qjslVELwJw",
-    "title": "Inginer Calitate Instalatii",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:47:08Z",
-    "status": "scraped",
-    "tags": [
-      "instalatii MEP",
-      "standarde tehnice"
-    ],
-    "matchPercentage": 78,
-    "reason": "Inginer calitate instalații MEP verifică direct lucrări mecanice, electrice și sanitare, domeniu foarte relevant."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/0lIDQtu2zZ",
-    "title": "Inginer Proiectare Instalatii Electrice Primare",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:47:08Z",
+    "date": "2026-12-08T17:52:24Z",
     "status": "scraped",
     "tags": [
       "instalatii electrice",
-      "dimensionare"
+      "executie lucrari"
     ],
-    "matchPercentage": 73,
-    "reason": "Proiectant instalații electrice primare în stații, dimensionare echipamente, relevant pentru ramura electrică."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/FOs0fT7Gtj",
-    "title": "Inginer Proiectare Instalatii Electrice Primare",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:47:08Z",
-    "status": "scraped",
-    "tags": [
-      "instalatii electrice",
-      "dimensionare"
-    ],
-    "matchPercentage": 73,
-    "reason": "Proiectant instalații electrice primare în stații, dimensionare echipamente, relevant pentru ramura electrică."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/B5YbGEBGbY",
-    "title": "Inginer Proiectant Instalatii Secundare",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:47:08Z",
-    "status": "scraped",
-    "tags": [
-      "instalatii electrice",
-      "proiectare"
-    ],
-    "matchPercentage": 72,
-    "reason": "Proiectant instalații electrice secundare (protecție, comandă, SCADA), potrivire bună pe instalații electrice."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS",
-    "title": "Inginer Proiectant Instalatii Secundare",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:47:08Z",
-    "status": "scraped",
-    "tags": [
-      "instalatii electrice",
-      "proiectare"
-    ],
-    "matchPercentage": 72,
-    "reason": "Proiectant instalații electrice secundare (protecție, comandă, SCADA), potrivire bună pe instalații electrice."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3447050",
-    "title": "INGINER ELECTRICIAN",
-    "company": "VERTATEL INTERNATIONAL S.R.L.",
-    "location": [
-      "MAGURELE",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:49:45Z",
-    "status": "scraped",
-    "tags": [
-      "instalatii electrice",
-      "retele electrice"
-    ],
-    "matchPercentage": 68,
-    "reason": "Inginer electrician entry-level care lucrează cu instalații electrice, potrivire parțială pe ramura electrică."
+    "matchPercentage": 82,
+    "reason": "Inginer implementare electrice pentru lucrari de MT/IT cu studierea proiectelor si liste de materiale foloseste competentele de instalatii electrice."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/oguBZks74u",
@@ -260,14 +98,158 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:47:08Z",
+    "date": "2026-12-08T17:52:24Z",
     "status": "scraped",
     "tags": [
       "instalatii electrice",
-      "standarde tehnice"
+      "calitate"
     ],
-    "matchPercentage": 66,
-    "reason": "Inginer calitate electrice verifică lucrări de instalații electrice, potrivire parțială pe ramura electrică."
+    "matchPercentage": 80,
+    "reason": "Inginer calitate electrice care verifica lucrarile de instalatii electrice se potriveste domeniului si nivelului de inceput."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/qjslVELwJw",
+    "title": "Inginer Calitate Instalatii",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:52:24Z",
+    "status": "scraped",
+    "tags": [
+      "instalatii MEP",
+      "control calitate"
+    ],
+    "matchPercentage": 78,
+    "reason": "Inginer calitate instalații MEP, direct pe instalații mecanice, electrice și sanitare."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/hdJCNz3hKz",
+    "title": "Inginer Calitate Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:52:24Z",
+    "status": "scraped",
+    "tags": [
+      "instalatii electrice",
+      "calitate"
+    ],
+    "matchPercentage": 78,
+    "reason": "Inginer controlul calitatii pentru lucrari de instalatii si echipamente mecanice se potriveste partial domeniului, la nivel de inginer."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3447050",
+    "title": "INGINER ELECTRICIAN",
+    "company": "VERTATEL INTERNATIONAL S.R.L.",
+    "location": [
+      "MAGURELE",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:53:59Z",
+    "status": "scraped",
+    "tags": [
+      "instalatii electrice",
+      "documentatie tehnica"
+    ],
+    "matchPercentage": 75,
+    "reason": "Inginer electrician entry-level care valorifică competențele de instalații electrice și documentație tehnică."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS",
+    "title": "Inginer Proiectant Instalatii Secundare",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:52:24Z",
+    "status": "scraped",
+    "tags": [
+      "proiectare instalatii",
+      "instalatii electrice"
+    ],
+    "matchPercentage": 75,
+    "reason": "Proiectant instalații secundare electrice, design tehnic relevant pentru instalații."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/B5YbGEBGbY",
+    "title": "Inginer Proiectant Instalatii Secundare",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:52:24Z",
+    "status": "scraped",
+    "tags": [
+      "proiectare instalatii",
+      "instalatii electrice"
+    ],
+    "matchPercentage": 75,
+    "reason": "Proiectant instalații secundare electrice la București, design tehnic relevant."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/0lIDQtu2zZ",
+    "title": "Inginer Proiectare Instalatii Electrice Primare",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:52:24Z",
+    "status": "scraped",
+    "tags": [
+      "proiectare instalatii",
+      "instalatii electrice"
+    ],
+    "matchPercentage": 75,
+    "reason": "Proiectare instalații electrice primare, dimensionare și documentație tehnică relevante."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/FOs0fT7Gtj",
+    "title": "Inginer Proiectare Instalatii Electrice Primare",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:52:24Z",
+    "status": "scraped",
+    "tags": [
+      "proiectare instalatii",
+      "instalatii electrice"
+    ],
+    "matchPercentage": 75,
+    "reason": "Proiectare instalații electrice primare la Cluj, dimensionare și documentație tehnică relevante."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/aACOOYIBiP",
+    "title": "Inginer Calitate Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Constanta",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:52:24Z",
+    "status": "scraped",
+    "tags": [
+      "instalatii electrice",
+      "control calitate"
+    ],
+    "matchPercentage": 65,
+    "reason": "Control calitate lucrări electrice, valorifică parțial competențele de instalații electrice."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/war0SBYryL",
@@ -278,14 +260,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T17:38:07Z",
+    "date": "2026-12-08T17:15:19Z",
     "status": "scraped",
     "tags": [
-      "exploatare instalatii",
-      "retele electrice"
+      "operare instalații",
+      "monitorizare energetică"
     ],
-    "matchPercentage": 65,
-    "reason": "Operating and dispatching electrical stations and power installations matches exploitation of electrical installations at an operational level."
+    "matchPercentage": 63,
+    "reason": "Operarea si monitorizarea statiilor si instalatiilor energetice se potriveste partial cu competentele de exploatare a instalatiilor, la nivel de entry/mid."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/bL6rHPpidb",
@@ -296,14 +278,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:47:08Z",
+    "date": "2026-12-08T17:52:24Z",
     "status": "scraped",
     "tags": [
-      "documentatie tehnica",
-      "selectie echipamente"
+      "ofertare",
+      "devize"
     ],
-    "matchPercentage": 62,
-    "reason": "Inginer ofertare energetic folosește parțial competențe tehnice pentru soluții și devize, dar accent comercial."
+    "matchPercentage": 60,
+    "reason": "Inginer ofertare energetic, parțial relevant prin soluții tehnice și devize, dar accent pe comercial/licitații."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/IWatG3gVPA",
@@ -314,13 +296,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:47:08Z",
+    "date": "2026-12-08T17:52:24Z",
     "status": "scraped",
     "tags": [
-      "documentatie tehnica",
-      "selectie echipamente"
+      "ofertare",
+      "devize"
     ],
-    "matchPercentage": 62,
-    "reason": "Inginer ofertare energetic folosește parțial competențe tehnice pentru soluții și devize, dar accent comercial."
+    "matchPercentage": 60,
+    "reason": "Inginer ofertare energetic la Cluj, potrivire parțială prin soluții tehnice și devize, cu accent comercial."
   }
 ]
